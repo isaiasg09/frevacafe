@@ -13,7 +13,7 @@ export const siteData = {
   instagram: "https://www.instagram.com/frevacafe/reels/",
   ifood:
     "https://www.ifood.com.br/delivery/recife-pe/freva-cafe-e-bistro-encruzilhada/94531a56-d8e5-4d92-863f-5877b297668e?utm_source=orderfood",
-  anota_ai: "https://pedido.anota.ai/loja/plaza-cafe",
+  anota_ai: null,
   logo_referencia: "https://share.google/x2vDX9ULC5WXwM8hH",
   horario_funcionamento: [
     "segunda-feira: Fechado",
@@ -151,13 +151,13 @@ export const featuredMenuGroups = {
 };
 
 export const scheduleRows = [
-  { dayIndex: 1, day: "Segunda-feira", hours: "Fechado", openHour: null, closeHour: null, closed: true },
-  { dayIndex: 2, day: "Terça-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
-  { dayIndex: 3, day: "Quarta-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
-  { dayIndex: 4, day: "Quinta-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
-  { dayIndex: 5, day: "Sexta-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
-  { dayIndex: 6, day: "Sábado", hours: "08:00 – 20:00", openHour: 8, closeHour: 20, closed: false },
-  { dayIndex: 0, day: "Domingo", hours: "08:00 – 20:00", openHour: 8, closeHour: 20, closed: false },
+  { dayIndex: 1, shortDay: "Seg", day: "Segunda-feira", hours: "Fechado", openHour: null, closeHour: null, closed: true },
+  { dayIndex: 2, shortDay: "Ter", day: "Terça-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
+  { dayIndex: 3, shortDay: "Qua", day: "Quarta-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
+  { dayIndex: 4, shortDay: "Qui", day: "Quinta-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
+  { dayIndex: 5, shortDay: "Sex", day: "Sexta-feira", hours: "12:00 – 20:00", openHour: 12, closeHour: 20, closed: false },
+  { dayIndex: 6, shortDay: "Sáb", day: "Sábado", hours: "08:00 – 20:00", openHour: 8, closeHour: 20, closed: false },
+  { dayIndex: 0, shortDay: "Dom", day: "Domingo", hours: "08:00 – 20:00", openHour: 8, closeHour: 20, closed: false },
 ];
 
 export function getRecifeStatus(now = new Date()) {

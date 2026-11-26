@@ -3,21 +3,21 @@ import { BrandMark } from "./BrandMark";
 
 export function Footer() {
   return (
-    <footer className="border-t border-accent-soft/55 bg-surface/65 py-16 pb-28 lg:pb-16">
+    <footer className="relative z-10 border-t border-sage/25 bg-sage-surface/40 py-14 pb-28 lg:pb-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <BrandMark />
+            <BrandMark tone="sage" size="lg" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-muted">
               Um café acolhedor e gastronômico na Encruzilhada, Recife. Pequeno, íntimo e essencial.
             </p>
-            <p className="mt-3 text-xs font-bold uppercase tracking-[0.18em] text-accent-dark">
+            <p className="mt-3 text-xs font-bold uppercase tracking-[0.18em] text-sage-deep">
               ★ {siteData.nota.toFixed(1).replace(".", ",")} ({siteData.total_avaliacoes} avaliações no Google)
             </p>
           </div>
 
           <div className="md:col-span-4">
-            <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-accent-dark">
+            <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-sage-deep">
               Onde Estamos
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink">{siteData.endereco}</p>
@@ -25,7 +25,7 @@ export function Footer() {
               Tel / WhatsApp:{" "}
               <a
                 href={`tel:${siteData.telefone_internacional.replace(/\s+/g, "")}`}
-                className="font-bold text-ink underline decoration-accent-soft underline-offset-4"
+                className="font-bold text-ink underline decoration-sage/50 underline-offset-4 hover:text-sage-deep"
               >
                 {siteData.telefone}
               </a>
@@ -36,7 +36,7 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-accent-dark">
+            <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-sage-deep">
               Canais Oficiais
             </h2>
             <ul className="mt-3 space-y-2 text-sm">
@@ -45,7 +45,7 @@ export function Footer() {
                   href={siteData.link_whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-ink underline decoration-accent-soft underline-offset-4 hover:text-accent-dark"
+                  className="text-ink underline decoration-sage/50 underline-offset-4 hover:text-sage-deep"
                 >
                   WhatsApp
                 </a>
@@ -55,7 +55,7 @@ export function Footer() {
                   href={siteData.link_google_maps}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-ink underline decoration-accent-soft underline-offset-4 hover:text-accent-dark"
+                  className="text-ink underline decoration-sage/50 underline-offset-4 hover:text-sage-deep"
                 >
                   Google Maps
                 </a>
@@ -66,7 +66,7 @@ export function Footer() {
                     href={siteData.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-ink underline decoration-accent-soft underline-offset-4 hover:text-accent-dark"
+                    className="text-ink underline decoration-sage/50 underline-offset-4 hover:text-sage-deep"
                   >
                     Instagram
                   </a>
@@ -78,7 +78,7 @@ export function Footer() {
                     href={siteData.ifood}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-ink underline decoration-accent-soft underline-offset-4 hover:text-accent-dark"
+                    className="text-ink underline decoration-sage/50 underline-offset-4 hover:text-sage-deep"
                   >
                     iFood
                   </a>
@@ -90,7 +90,7 @@ export function Footer() {
                     href={siteData.anota_ai}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-ink underline decoration-accent-soft underline-offset-4 hover:text-accent-dark"
+                    className="text-ink underline decoration-sage/50 underline-offset-4 hover:text-sage-deep"
                   >
                     Anota AI
                   </a>
@@ -100,7 +100,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col justify-between gap-3 border-t border-accent-soft/45 pt-6 text-xs text-ink-muted sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col justify-between gap-3 border-t border-sage/20 pt-6 text-xs text-ink-muted sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} {siteData.nome} · {siteData.cidade}, PE.</p>
           <p>Dados, fotos e avaliações reais verificadas.</p>
         </div>
